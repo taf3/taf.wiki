@@ -3,7 +3,6 @@ TAF architecture
 
 Directory structure of TAF
 ^^^^^^^^^^^^^^^^^^^^^^^^^^
-
 The current implementation of the testing framework has the following directory structure (only high-level directories are shown)::
 
     + taf-repo
