@@ -13,9 +13,3 @@ Goals
 * create the reporting processing functionality;
 * create the smart regression analysis functionality
 
-
-.. toctree::
-   :maxdepth: 6
-
-   TAF Architecture
-   Test execution preconfiguration
