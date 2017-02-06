@@ -26,17 +26,14 @@ Directory **"unittests"** contains TAF unittests and TAF functional tests.
 
 TAF plugins
 ^^^^^^^^^^^
-Available **TAF plugins** located in **plugins** sub-directory:
-
-The most useful of plugins are:
+Available **TAF plugins** located in **plugins** sub-directory. The most useful of plugins are:
 
 plugins.pytest_reportingserver
 ++++++++++++++++++++++++++++++
 * Starts Reporting Server as a separate process.
 * Collects information about test case duration split by stages (setup/call/teardown).
 * Options:
-
-  `--xml_html` - create html report file at given path.
+    `--xml_html` - create html report file at given path.
 
 plugins.pytest_returns
 ++++++++++++++++++++++
@@ -50,8 +47,7 @@ plugins.pytest_syslog
 * Send notifications about test case start/end to the remote syslog server.
 
 * Options:
-
-  `syslog` – enable syslog plugin. False by default.
+    `syslog` – enable syslog plugin. False by default.
 
 * Separate device must be specified in the environment Json file with ‘syslog_settings’ instance_type value, e.g.::
 ```
